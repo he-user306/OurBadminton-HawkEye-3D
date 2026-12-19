@@ -1,0 +1,11 @@
+# 羽毛球鹰眼核心算法运行依赖（支持 Python 3.9+）
+# 1) 仅跑「标定 + 三维重建 + 落点判线 + 3D 核验回放」只需下面 5 个包：
+numpy>=1.24.4
+scipy>=1.11.0
+opencv-python>=4.9.0
+matplotlib>=3.8.0
+pytest>=8.0.0
+
+# 2) 若需同时从原始视频跑「YOLO 二维检测（run_2d / run_multi_2d）」，请再安装：
+#    pip install ultralytics
+#    （建议有 NVIDIA 显卡时先安装对应 CUDA 版本的 PyTorch 以获得 10 倍以上加速）
