@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "description": "Court #19 (2026-12-11) sub-pixel auto-fitted ground court line intersections (24 points total)",
+  "image_size": [
+    1440,
+    1080
+  ],
+  "share_focal": true,
+  "estimate_k1": true,
+  "cameras": {
+    "DB2954574": {
+      "near_base_left_doubles": [
+        351.075511331931,
+        1042.0751242622964
+      ],
+      "near_base_left_singles": [
+        519.3196393683746,
+        1027.8982703406984
+      ],
+      "near_base_center": [
+        1294.7712261697156,
+        962.555937162968
+      ],
+      "near_long_left_doubles": [
+        312.2861513941147,
+        953.7290188219923
+      ],
+      "near_long_left_singles": [
+        460.2010308779927,
+        944.2780265822985
+      ],
+      "near_long_center": [
+        1160.3616296937143,
+        899.5414023222074
+      ],
+      "near_short_left_doubles": [
+        209.749641542905,
+        720.1932934241541
+      ],
+      "near_short_left_singles": [
+        300.6272946776373,
+        718.5691498132653
+      ],
+      "near_short_center": [
+        756.9536617179708,
+        710.4137944762398
+      ],
+      "near_short_right_singles": [
+        1145.9731840303573,
+        703.4613309180315
+      ],
+      "near_short_right_doubles": [
+        1206.6926793190135,
+        702.3761666677702
+      ],
+      "far_short_left_singles": [
+        231.2413335779539,
+        620.4262616647675
+      ],
+      "far_short_right_singles": [
+        865.3451529414336,
+        620.3112761029006
+      ],
+      "far_short_right_doubles": [
+        915.4880572990053,
+        620.3021834119954
+      ]
+    },
+    "DB3031707": {
+      "near_base_right_doubles": [
+        1036.7120620786918,
+        1056.014841533709
+      ],
+      "near_base_right_singles": [
+        867.9345798688104,
+        1044.9019052460285
+      ],
+      "near_long_right_doubles": [
+        1063.9180776240019,
+        969.8010305298785
+      ],
+      "near_long_right_singles": [
+        916.6004936995307,
+        962.6440351202666
+      ],
+      "near_long_center": [
+        202.33058702089713,
+        927.9433136779176
+      ],
+      "near_short_right_doubles": [
+        1135.272079006288,
+        743.685582668942
+      ],
+      "near_short_right_singles": [
+        1046.5754848067272,
+        742.9529804062417
+      ],
+      "near_short_center": [
+        588.1026608637475,
+        739.1661582487693
+      ],
+      "far_short_right_doubles": [
+        1165.7265669446613,
+        647.177607696843
+      ],
+      "far_short_right_singles": [
+        1102.9593290666842,
+        647.6498293247763
+      ]
+    }
+  }
+}
