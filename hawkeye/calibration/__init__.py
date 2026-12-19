@@ -1,0 +1,73 @@
+"""相机标定与标准羽毛球场坐标系模块。"""
+from .court import (
+    COURT_HALF_LENGTH,
+    COURT_KEYPOINTS_3D,
+    COURT_LENGTH,
+    COURT_WIDTH_DOUBLES,
+    COURT_WIDTH_SINGLES,
+    LINE_WIDTH,
+    NET_CENTER_HEIGHT,
+    NET_POST_HEIGHT,
+    SHUTTLE_CORK_RADIUS,
+    BoundaryEvaluation,
+    build_court_keypoints,
+    court_bounds,
+    evaluate_court_boundary,
+    get_court_ground_lines,
+    get_net_lines,
+)
+from .extrinsics import (
+    calibrate_camera_extrinsics,
+    calibrate_camera_from_court,
+    refine_rig_shared_intrinsics,
+    resolve_correspondences,
+)
+from .intrinsics import (
+    IntrinsicCalibrationResult,
+    calibrate_intrinsics_from_images,
+    calibrate_intrinsics_from_manifest,
+    generate_checkerboard_image,
+)
+from .models import (
+    COORDINATE_FRAME_SPEC,
+    CameraCalibration,
+    RigCalibration,
+    compute_plane_homography,
+    load_calibration,
+    save_calibration,
+)
+from .visualize import render_calibration_overlay, save_rig_verification_sheet
+
+__all__ = [
+    "COORDINATE_FRAME_SPEC",
+    "COURT_HALF_LENGTH",
+    "COURT_KEYPOINTS_3D",
+    "COURT_LENGTH",
+    "COURT_WIDTH_DOUBLES",
+    "COURT_WIDTH_SINGLES",
+    "LINE_WIDTH",
+    "NET_CENTER_HEIGHT",
+    "NET_POST_HEIGHT",
+    "SHUTTLE_CORK_RADIUS",
+    "BoundaryEvaluation",
+    "CameraCalibration",
+    "IntrinsicCalibrationResult",
+    "RigCalibration",
+    "build_court_keypoints",
+    "calibrate_camera_extrinsics",
+    "calibrate_camera_from_court",
+    "calibrate_intrinsics_from_images",
+    "calibrate_intrinsics_from_manifest",
+    "compute_plane_homography",
+    "court_bounds",
+    "evaluate_court_boundary",
+    "generate_checkerboard_image",
+    "get_court_ground_lines",
+    "get_net_lines",
+    "load_calibration",
+    "refine_rig_shared_intrinsics",
+    "render_calibration_overlay",
+    "resolve_correspondences",
+    "save_calibration",
+    "save_rig_verification_sheet",
+]
